@@ -1,9 +1,9 @@
 cask "specdeck" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.9.0"
-  sha256 arm:   "edd82ba6949f65014e505fad2920e1ddb63d101d6a9bb4058e4b3387abd346d6",
-         intel: "0dfe921fda8e4999b032cc13919f5dbc5999a41ec46753cb284cd6886ee4322f"
+  version "1.9.1"
+  sha256 arm:   "73225d42e1bea6efa77897f7b620e15a2152b2e0bf66e94587f474def7b64640",
+         intel: "de929665c4048be2e9aad282ba2123a13d36d011498357e15005eee48b5deda5"
 
   url "https://github.com/nickhartjes/specdeck/releases/download/v#{version}/SpecDeck-#{arch}.dmg"
   name "SpecDeck"
